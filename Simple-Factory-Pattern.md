@@ -16,7 +16,7 @@ TODO - insert a diagram
 
 This simple factory pattern can be made a static factory pattern when the factory method in the factory class is made **static**. 
 
-bq. What are the advantages of having this factory method static, as opposed have the constructor as the factory method ?
+> What are the advantages of having this factory method static, as opposed have the constructor as the factory method ?
 
 1. Static functions have name, unlike the constructors, so its more readable
 2. Unlike the constructors, they are not required to be instantiated (create the class) every time they are needed
