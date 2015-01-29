@@ -15,5 +15,5 @@ Factories uses factory methods that produces a Product.
 Things can get complicated, where 
 * Factory classes are concrete - _this is [Simple Factory Pattern](https://github.com/raajvinay/nammalvar/wiki/Simple-Factory-Pattern)_
 * Factory method in the Factory class is static _`this is Static Factory Pattern`_
-* Factory classes can be abstract and subclasses decide what Products are created _`this is Factory Pattern`_
+* Factory classes can be abstract and subclasses decide what Products are created _this is [Factory Method Pattern](https://github.com/raajvinay/nammalvar/wiki/Factory-Method-Design-Pattern)_
 * Products can also be abstract _`this is Abstract Factory Pattern`_
