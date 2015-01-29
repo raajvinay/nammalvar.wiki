@@ -20,6 +20,6 @@ bq. What are the advantages of having this factory method static, as opposed hav
 
 1. Static functions have name, unlike the constructors, so its more readable
 2. Unlike the constructors, they are not required to be instantiated (create the class) every time they are needed
-3. unlike the constructors, they can return an Object of any subtype
+3. Unlike the constructors, they can return an Object of any subtype
 
 But one of the main disadvantages of using the static factory method is that the classes without public/protected constructors can't be subclassed.
